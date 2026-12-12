@@ -1,0 +1,101 @@
+.hero {
+  width: 1152px;
+  margin: 0 auto;
+
+  &__title {
+    width: 784px;
+    font-family: Mulish;
+    font-weight: 800;
+    font-style: Heavy;
+    font-size: 96px;
+    line-height: 96px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #0c0c0c;
+  }
+
+  &__item {
+    width: 491px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    &__download {
+      height: 28px;
+      padding: 15px;
+      font-family: Mulish;
+      font-weight: 600;
+      font-style: Semibold;
+      font-size: 19px;
+      line-height: 19px;
+      letter-spacing: 0%;
+      text-align: center;
+      vertical-align: middle;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 12px;
+      background-color: #1f1f1f;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      box-shadow: 0 25px 60px 0px black;
+    }
+
+    &__p {
+      width: 220px;
+      height: 53px;
+      padding: 0px 15px;
+      display: flex;
+      justify-content: space-between;
+      border: 2px solid #ff6154;
+      border-radius: 10px;
+      align-items: center;
+      text-decoration: none;
+      color: #ff6154;
+
+      &__list1 {
+        width: 134px;
+        padding: 0;
+        display: block;
+        list-style: none;
+        margin-left: 10px;
+
+        &__item1 {
+          font-family: Mulish;
+          font-weight: 700;
+          font-style: Bold;
+          font-size: 9px;
+          line-height: 100%;
+          letter-spacing: 0%;
+        }
+
+        &__item2 {
+          width: 134px;
+          font-family: Mulish;
+          font-weight: 700;
+          font-style: Bold;
+          font-size: 21px;
+          line-height: 100%;
+          letter-spacing: 0%;
+        }
+      }
+
+      &__list2 {
+        width: 22px;
+        display: block;
+        list-style: none;
+        text-align: center;
+        padding: 0;
+
+        &__item2 {
+          font-family: Mulish;
+          font-weight: 700;
+          font-style: Bold;
+          font-size: 13px;
+          line-height: 100%;
+          letter-spacing: 0%;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  &__list {
+    width: 405px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+
+    &__item {
+        
+        &__link, &__download {
+            padding: 15px;
+            font-family: Mulish;
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 18px;
+            line-height: 21.6px;
+            letter-spacing: -0.2px;
+            vertical-align: middle;
+            color: #000000;
+            text-decoration: none;
+        }
+
+        &__download {
+            border-radius: 12px;
+            background-color: #00000008;
+            display: flex;
+            gap: 8px;
+            align-items: center;
+        }
+    }
+
+  }
+}
